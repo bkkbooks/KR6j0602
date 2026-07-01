@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0602/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說聖大總持王經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1371.xml
+    old_id: T21n1371
+hash: sha256:349f028a5194bb61eba737522e8db73d90b00d331e77e13958c693d1fcdedcff

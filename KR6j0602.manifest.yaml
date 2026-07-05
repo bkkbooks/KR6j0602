@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0602_000.yaml, hash: 'sha256:349f028a5194bb61eba737522e8db73d90b00d331e77e13958c693d1fcdedcff'}
-  - {seq: 1, filename: KR6j0602_001.yaml, hash: 'sha256:61e5450e22f45aa0d8a5724b70b2a22828761c7eb12908796c385edcbb798816'}
+  - {seq: 1, filename: KR6j0602_001.yaml, hash: 'sha256:019dbc568db26fcf6849547ce316573518e2d311f2bdd4088752fe8ca5864d05'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0602_001.markers.yaml, hash: 'sha256:7dd8dbabdd963515eb6da28de1e44e4c7b9cdef0320ef5db85394e5c8d948812'}
+  - {seq: 0, role: markers, filename: assets/KR6j0602_000.markers.yaml, hash: 'sha256:ff217bdd28fd118eb3855ffa20a8da79ef51a73189002268ad3abd41e54afda2'}
+  - {seq: 1, role: markers, filename: assets/KR6j0602_001.markers.yaml, hash: 'sha256:05a4b3021e6da43564c2e661e7eb0621f2ae0e8e535e64de5d6c2e0db6f615a5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 佛說聖大總持王經
   type: juan
   level: 1
-hash: sha256:ea1cbdf67b440b154f09a487fef955ad690dce773d98b598b4f1143e27512fab
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:715b5da2cfd12bc54a7dafc72020cf206b671c974993f6ce0a26bb826cd552aa
